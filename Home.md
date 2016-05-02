@@ -67,5 +67,5 @@
 |운전 1종 면허 | 2011.07 | 서울지방 경찰청|
 
 ####연락처
-github: https://github.com/qhrud8015 
+github: https://github.com/qhrud8015   
 email: qhrud8015@naver.com
